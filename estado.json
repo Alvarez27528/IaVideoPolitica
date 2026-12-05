@@ -1,0 +1,96 @@
+{
+ "huecos": {
+  "2026-12-03T21:00:00+01:00": {
+   "posts": {
+    "tiktok": {
+     "ok": true,
+     "id": "6b11c783430632ecb815763a",
+     "estado": "scheduled",
+     "canal": "politicasinfiltrosesp",
+     "revisado": true,
+     "enlace": "https://www.tiktok.com/@politicasinfiltrosesp/video/7715170093654691105?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+    },
+    "instagram": {
+     "ok": true,
+     "id": "6b11c783bc5763a07c91745e",
+     "estado": "scheduled",
+     "canal": "politicasinfiltroesp",
+     "revisado": true,
+     "enlace": "https://www.instagram.com/reel/Dgf8AbDQCp3/"
+    }
+   },
+   "intentos": 1,
+   "video": "20261203_2100_psoe-pacta-sucesion-sanchez.mp4",
+   "titulo": "PSOE pacta sucesión Sánchez",
+   "fuente": "El Mundo",
+   "link": "https://www.elmundo.es/espana/2026/12/02/6b107483e9cf4a5e798b4575.html",
+   "texto": "Según el Gobierno, los secretarios generales acordaron que Francina Armengol dirija la Gestora para controlar la transición. El calendario para las primarias y el congreso extraordinario aún no está claro. ¿Qué calendario adoptará el PSOE para la sucesión de Sánchez?\n\n#PSOE #Sánchez #Gestora #Sucesión #Renovación #PolíticaEspañola #politica #españa #noticias #politicasinfiltros\n\nFuente: El Mundo",
+   "url": "https://alvarez27528.github.io/IaVideoPolitica/v/20261203_2100_psoe-pacta-sucesion-sanchez.mp4"
+  },
+  "2026-12-04T09:00:00+01:00": {
+   "posts": {},
+   "intentos": 0,
+   "avisado": true
+  },
+  "2026-12-03T09:00:00+01:00": {
+   "posts": {},
+   "intentos": 0,
+   "avisado": true
+  },
+  "2026-12-04T21:00:00+01:00": {
+   "posts": {
+    "tiktok": {
+     "ok": true,
+     "id": "6b1312661925655da3b8c9c5",
+     "estado": "scheduled",
+     "canal": "politicasinfiltrosesp",
+     "revisado": true,
+     "enlace": "https://www.tiktok.com/@politicasinfiltrosesp/video/7715541323058629927?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+    },
+    "instagram": {
+     "ok": true,
+     "id": "6b131267eeb274c85cff0d43",
+     "estado": "scheduled",
+     "canal": "politicasinfiltroesp",
+     "revisado": true,
+     "enlace": "https://www.instagram.com/reel/Dgig3B2TZT5/"
+    }
+   },
+   "intentos": 1,
+   "video": "20261204_2100_psoe-busca-nueva-direccion.mp4",
+   "titulo": "PSOE busca nueva dirección",
+   "fuente": "El País",
+   "link": "https://elpais.com/espana/elecciones-generales/2026-12-04/los-lideres-territoriales-del-psoe-proponen-a-cargos-de-su-total-confianza-para-la-gestora-que-pilotara-el-partido.html",
+   "texto": "Según el Gobierno, líderes territoriales del PSOE proponen cargos de confianza para la gestora que pilotará el partido. ¿Crees que esta medida ayudará a sanear la situación del partido?\n\n#PSOE #Gestora #RenovaciónPolítica #Internas #PolíticaEspañola #Renovación #politica #españa #noticias #politicasinfiltros\n\nFuente: El País",
+   "url": "https://alvarez27528.github.io/IaVideoPolitica/v/20261204_2100_psoe-busca-nueva-direccion.mp4"
+  },
+  "2026-12-05T09:00:00+01:00": {
+   "posts": {},
+   "intentos": 0,
+   "avisado": true
+  },
+  "2026-12-05T21:00:00+01:00": {
+   "posts": {
+    "tiktok": {
+     "ok": true,
+     "id": "6b1466846f7991d6c5d6d2e9",
+     "estado": "scheduled",
+     "canal": "politicasinfiltrosesp"
+    },
+    "instagram": {
+     "ok": true,
+     "id": "6b146685b4760ec00e0be1b2",
+     "estado": "scheduled",
+     "canal": "politicasinfiltroesp"
+    }
+   },
+   "intentos": 1,
+   "video": "20261205_2100_armengol-dirige-nuevo-psoe.mp4",
+   "titulo": "Armengol dirige nuevo PSOE",
+   "fuente": "El País",
+   "link": "https://elpais.com/espana/elecciones-generales/2026-12-05/armengol-espanta-los-fantasmas-de-la-gestora-de-2017.html",
+   "texto": "Francina Armengol, ex presidenta de Baleares, dirige una nueva gestora en el PSOE. En solo cinco días se ha logrado un equilibrio entre perfiles de peso. ¿Podrá esta estructura evitar futuros conflictos internos?\n\n#PSOE #FrancinaArmengol #Primarias2023 #Gestora #Equilibrio #Estructura #politica #españa #noticias #politicasinfiltros\n\nFuente: El País",
+   "url": "https://alvarez27528.github.io/IaVideoPolitica/v/20261205_2100_armengol-dirige-nuevo-psoe.mp4"
+  }
+ }
+}
