@@ -1,0 +1,67 @@
+{
+ "huecos": {
+  "2026-12-07T21:00:00+01:00": {
+   "posts": {},
+   "intentos": 0,
+   "avisado": true
+  },
+  "2026-12-08T09:00:00+01:00": {
+   "posts": {},
+   "intentos": 0,
+   "avisado": true
+  },
+  "2026-12-08T21:00:00+01:00": {
+   "posts": {},
+   "intentos": 0,
+   "avisado": true
+  },
+  "2026-12-09T09:00:00+01:00": {
+   "posts": {},
+   "intentos": 0,
+   "avisado": true
+  },
+  "2026-12-09T21:00:00+01:00": {
+   "posts": {},
+   "intentos": 0,
+   "avisado": true
+  },
+  "2026-12-10T21:00:00+01:00": {
+   "posts": {
+    "tiktok": {
+     "ok": true,
+     "id": "6b1b048e3c070797c73a9fde",
+     "estado": "sending",
+     "canal": "politicasinfiltrosesp"
+    },
+    "instagram": {
+     "ok": true,
+     "id": "6b1b04993c070797c73aa22e",
+     "estado": "sending",
+     "canal": "politicasinfiltroesp"
+    }
+   },
+   "intentos": 1,
+   "video": "20261210_2100_pp-confirmara-derogacion-leyes-memoria-y.mp4",
+   "titulo": "PP confirmará derogación leyes memoria y amnistía",
+   "fuente": "El País",
+   "link": "https://elpais.com/espana/2026-12-10/el-pp-apuesta-a-que-el-23-de-diciembre-ya-habra-acuerdo-con-vox.html",
+   "texto": "El Partido Popular anunció que derogará la ley de memoria democrática y la de amnistía. La negociación con Vox avanza para el 23 de diciembre. ¿Cómo afectará esta medida a la reconciliación nacional?\n\n#PP #Vox #Leyes #Memoria #Constitucion #Negociaciones #politica #españa #noticias #politicasinfiltros\n\nFuente: El País",
+   "url": "https://alvarez27528.github.io/IaVideoPolitica/v/20261210_2100_pp-confirmara-derogacion-leyes-memoria-y.mp4"
+  },
+  "2026-12-11T09:00:00+01:00": {
+   "posts": {},
+   "intentos": 0,
+   "avisado": true
+  },
+  "2026-12-10T09:00:00+01:00": {
+   "posts": {},
+   "intentos": 0,
+   "avisado": true
+  },
+  "2026-12-11T21:00:00+01:00": {
+   "posts": {},
+   "intentos": 0,
+   "avisado": true
+  }
+ }
+}
