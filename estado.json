@@ -1,0 +1,101 @@
+{
+ "huecos": {
+  "2026-12-23T09:00:00+01:00": {
+   "posts": {},
+   "intentos": 0,
+   "avisado": true
+  },
+  "2026-12-23T21:00:00+01:00": {
+   "posts": {},
+   "intentos": 0,
+   "avisado": true
+  },
+  "2026-12-24T09:00:00+01:00": {
+   "posts": {},
+   "intentos": 0,
+   "avisado": true
+  },
+  "2026-12-24T21:00:00+01:00": {
+   "posts": {
+    "tiktok": {
+     "ok": true,
+     "id": "6b2d6ce417c09749fe14dcf4",
+     "estado": "scheduled",
+     "canal": "politicasinfiltrosesp",
+     "revisado": true,
+     "enlace": "https://tiktok.com/@politicasinfiltrosesp/video/7722963042157219105"
+    },
+    "instagram": {
+     "ok": true,
+     "id": "6b2d6ce517c09749fe14dcf7",
+     "estado": "scheduled",
+     "canal": "politicasinfiltroesp",
+     "revisado": true,
+     "enlace": "https://www.instagram.com/reel/DhWAy0Qh-BI/"
+    }
+   },
+   "intentos": 1,
+   "video": "20261224_2100_alvarez-de-toledo-promete-reformas.mp4",
+   "titulo": "Álvarez de Toledo promete reformas",
+   "fuente": "El Mundo",
+   "link": "https://www.elmundo.es/espana/2026/12/23/6b2c0d4721efa05c4b8b459a.html",
+   "texto": "Álvarez de Toledo, elegida con el apoyo de PP, Vox y UPN, anuncia reformas para fortalecer la independencia del Congreso. ¿Cuáles son sus principales objetivos?\n\n#CayetanaÁlvarezdeToledo #Congreso #PP #Vox #Regeneración #ReformaReglamento #politica #españa #noticias #politicasinfiltros\n\nFuente: El Mundo",
+   "url": "https://alvarez27528.github.io/IaVideoPolitica/v/20261224_2100_alvarez-de-toledo-promete-reformas.mp4"
+  },
+  "2026-12-25T09:00:00+01:00": {
+   "posts": {
+    "tiktok": {
+     "ok": true,
+     "id": "6b2e0eca3b7750b7ea706f8d",
+     "estado": "scheduled",
+     "canal": "politicasinfiltrosesp",
+     "revisado": true,
+     "enlace": "https://tiktok.com/@politicasinfiltrosesp/video/7723148513013468455"
+    },
+    "instagram": {
+     "ok": true,
+     "id": "6b2e0eca1444d0e1aa2df31d",
+     "estado": "scheduled",
+     "canal": "politicasinfiltroesp",
+     "revisado": true,
+     "enlace": "https://www.instagram.com/reel/DhXTJRZSD2X/"
+    }
+   },
+   "intentos": 1,
+   "video": "20261225_0900_rollan-el-discreto-presidente-del-senado.mp4",
+   "titulo": "Rollán, el discreto presidente del Senado",
+   "fuente": "elDiario.es",
+   "link": "https://www.eldiario.es/politica/pedro-rollan-hombre-discreto-feijoo-mantiene-frente-senado_1_13755659.html",
+   "texto": "Según el Gobierno, Alberto Núñez Feijóo ha reelegido a Pedro Rollán como presidente del Senado. Rollán, conocido por su discurso pausado, ha vuelto a ser el senador con más votos. ¿Qué cambios esperas en su gestión?\n\n#PedroRollán #SenadoEspaña #AlbertoFeijóo #PP #PolíticaEspañola #Gobierno #politica #españa #noticias #politicasinfiltros\n\nFuente: elDiario.es",
+   "url": "https://alvarez27528.github.io/IaVideoPolitica/v/20261225_0900_rollan-el-discreto-presidente-del-senado.mp4"
+  },
+  "2026-12-25T21:00:00+01:00": {
+   "posts": {},
+   "intentos": 0,
+   "avisado": true
+  },
+  "2026-12-26T09:00:00+01:00": {
+   "posts": {
+    "tiktok": {
+     "ok": true,
+     "id": "6b2f6e149150bd720a949049",
+     "estado": "scheduled",
+     "canal": "politicasinfiltrosesp"
+    },
+    "instagram": {
+     "ok": true,
+     "id": "6b2f6e1520526577bbaee018",
+     "estado": "scheduled",
+     "canal": "politicasinfiltroesp"
+    }
+   },
+   "intentos": 1,
+   "video": "20261226_0900_eh-bildu-busca-liderazgo-politico.mp4",
+   "titulo": "EH Bildu busca liderazgo político",
+   "fuente": "El País",
+   "link": "https://elpais.com/espana/2026-12-26/eh-bildu-aprovecha-el-exito-electoral-para-tratar-de-liderar-la-batalla-contra-pp-y-vox.html",
+   "texto": "EH Bildu, PP, Vox, oposición, política española\n\n#EHBildu #PP #Vox #políticaespañola #oposición #elecciones #politica #españa #noticias #politicasinfiltros\n\nFuente: El País",
+   "url": "https://alvarez27528.github.io/IaVideoPolitica/v/20261226_0900_eh-bildu-busca-liderazgo-politico.mp4"
+  }
+ }
+}
