@@ -1,0 +1,101 @@
+{
+ "huecos": {
+  "2026-12-30T09:00:00+01:00": {
+   "posts": {},
+   "intentos": 0,
+   "avisado": true
+  },
+  "2026-12-30T21:00:00+01:00": {
+   "posts": {},
+   "intentos": 0,
+   "avisado": true
+  },
+  "2026-12-31T09:00:00+01:00": {
+   "posts": {
+    "tiktok": {
+     "ok": true,
+     "id": "6b35fced897ea29066ec4b7b",
+     "estado": "scheduled",
+     "canal": "politicasinfiltrosesp",
+     "revisado": true,
+     "enlace": "https://tiktok.com/@politicasinfiltrosesp/video/7725375015478119713"
+    },
+    "instagram": {
+     "ok": true,
+     "id": "6b35fced897ea29066ec4b7c",
+     "estado": "scheduled",
+     "canal": "politicasinfiltroesp",
+     "revisado": true,
+     "enlace": "https://www.instagram.com/reel/Dhmv6eeJ7T0/"
+    }
+   },
+   "intentos": 1,
+   "video": "20261231_0900_feijoo-acelera-negociaciones-con-vox.mp4",
+   "titulo": "Feijóo acelera negociaciones con Vox",
+   "fuente": "elDiario.es",
+   "link": "https://www.eldiario.es/politica/feijoo-aprovecha-fiestas-acelerar-negociacion-radar-vox-e-sumar-partido_1_13766784.html",
+   "texto": "El PP y Vox continúan en secreto las negociaciones para la investidura de Feijóo. Discrepancias sobre política exterior ponen en riesgo acuerdo. ¿Podrá Feijóo formar gobierno con el apoyo de Vox?\n\n#PP #Vox #Investidura #Feijóo #Negociaciones #Política #politica #españa #noticias #politicasinfiltros\n\nFuente: elDiario.es",
+   "url": "https://alvarez27528.github.io/IaVideoPolitica/v/20261231_0900_feijoo-acelera-negociaciones-con-vox.mp4"
+  },
+  "2026-12-31T21:00:00+01:00": {
+   "posts": {},
+   "intentos": 0,
+   "avisado": true
+  },
+  "2027-01-01T09:00:00+01:00": {
+   "posts": {},
+   "intentos": 0,
+   "avisado": true
+  },
+  "2027-01-01T21:00:00+01:00": {
+   "posts": {
+    "tiktok": {
+     "ok": true,
+     "id": "6b3808bf5871fb99d59b5112",
+     "estado": "sending",
+     "canal": "politicasinfiltrosesp",
+     "revisado": true,
+     "enlace": "https://tiktok.com/@politicasinfiltrosesp/video/7725934826267626791"
+    },
+    "instagram": {
+     "ok": true,
+     "id": "6b3808ca392b2fb2d3e34529",
+     "estado": "sending",
+     "canal": "politicasinfiltroesp",
+     "revisado": true,
+     "enlace": "https://www.instagram.com/reel/Dhqoi3dhyAq/"
+    }
+   },
+   "intentos": 1,
+   "video": "20270101_2100_interior-busca-maquina-para-destruir-arm.mp4",
+   "titulo": "Interior busca máquina para destruir armas",
+   "fuente": "El País",
+   "link": "https://elpais.com/espana/2027-01-01/interior-busca-una-maquina-para-automatizar-la-destruccion-de-mas-de-80000-armas-almacenadas.html",
+   "texto": "Interior busca máquina para destruir más de 80.000 armas almacenadas. Proceso manual y lento. ¿Qué opiniones tienes sobre la necesidad de automatización?\n\n#Interior #Armamento #Seguridad #Tecnología #Policía #Destrucción #politica #españa #noticias #politicasinfiltros\n\nFuente: El País",
+   "url": "https://alvarez27528.github.io/IaVideoPolitica/v/20270101_2100_interior-busca-maquina-para-destruir-arm.mp4"
+  },
+  "2027-01-02T09:00:00+01:00": {
+   "posts": {
+    "tiktok": {
+     "ok": true,
+     "id": "6b38ae3e5871fb99d5ddd99c",
+     "estado": "sending",
+     "canal": "politicasinfiltrosesp"
+    },
+    "instagram": {
+     "ok": true,
+     "id": "6b38ae487dc5efb273ae7f9f",
+     "estado": "sending",
+     "canal": "politicasinfiltroesp"
+    }
+   },
+   "intentos": 1,
+   "video": "20270102_0900_pp-veto-bildu-psoe-divide.mp4",
+   "titulo": "PP vetó Bildu, PSOE divide",
+   "fuente": "El País",
+   "link": "https://elpais.com/espana/2027-01-02/el-veto-del-pp-a-bildu-enfrenta-al-psoe-con-sus-antiguos-socios.html",
+   "texto": "El PP ha vetado la entrada de Bildu en el Congreso, generando tensiones con el PSOE. ¿Qué impacto tendrá esta decisión en la política española?\n\n#PP #Bildu #PSOE #Política #Estabilidad #Gobierno #politica #españa #noticias #politicasinfiltros\n\nFuente: El País",
+   "url": "https://alvarez27528.github.io/IaVideoPolitica/v/20270102_0900_pp-veto-bildu-psoe-divide.mp4"
+  }
+ }
+}
